@@ -1,0 +1,5 @@
+#Things to ignore (not keep in github)
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
